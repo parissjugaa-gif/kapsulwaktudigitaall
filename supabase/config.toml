@@ -1,0 +1,4 @@
+project_id = "five-years-from-now"
+
+[functions.notify-opening]
+verify_jwt = false
