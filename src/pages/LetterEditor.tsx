@@ -552,7 +552,7 @@ export default function LetterEditor() {
                   <button
                     onClick={() => removeMedia(m)}
                     className="absolute right-1.5 top-1.5 hidden group-hover:flex rounded-full bg-ink/85 p-1 text-ivory hover:text-danger transition-colors"
-                    aria-label="Remove photo"
+                    aria-label="Hapus foto"
                   >
                     <X size={13} />
                   </button>
@@ -566,9 +566,9 @@ export default function LetterEditor() {
 
       <SiteFooter />
 
-      <Modal open={previewOpen} onClose={() => setPreviewOpen(false)} title="Preview" wide>
+      <Modal open={previewOpen} onClose={() => setPreviewOpen(false)} title="Pratinjau" wide>
         <div className="letter-paper rounded-md p-8 font-serif text-[17px] leading-[1.8] whitespace-pre-wrap max-h-[50vh] overflow-y-auto">
-          {content || 'Nothing written yet.'}
+          {content || 'Belum ada yang ditulis.'}
         </div>
         {voiceNote && (
           <div className="mt-4">
